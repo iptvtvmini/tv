@@ -284,10 +284,11 @@ https://jmp2.uk/rok-ffe5d9e0480d1c5e1dcead3abd966ac7.m3u8
 #EXTINF:-1 tvg-logo="",Supermarket Sweep
 https://jmp2.uk/rok-62b4eba68f3051c68d2beb22dc94ebbc.m3u8
 
+#EXTINF:-1 tvg-logo="",The Cube
+https://ca7c5fe4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1hdV9UaGVDdWJlX0hMUw/playlist.m3u8?ads.wurl_channel=2228&ads.wurl_name=TheCube&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x
 
 
-
-#EXTINF:-1 channel-id="3580b15015379c4256440b0e119d46ed" tvg-id="3580b15015379c4256440b0e119d46ed" tvg-chno="629" tvg-name="America's Got Talent" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3580b15015379c4256440b0e119d46ed/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1775265472400_AGT_HUD_260x147_CenterAligned.png",America's Got Talent
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3580b15015379c4256440b0e119d46ed/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1775265472400_AGT_HUD_260x147_CenterAligned.png",America's Got Talent
 https://jmp2.uk/rok-3580b15015379c4256440b0e119d46ed.m3u8
 
 #EXTINF:-1 tvg-id="",American Got Talent 2
@@ -357,8 +358,6 @@ https://livechannel.mdc.akamaized.net/stitch/livechannel/1279/master.m3u8?channe
 #EXTINF:-1 tvg-id="" tvg-logo="",Hi Life
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=670a0fe52522596e22014d24&AV_CHANNEL_NAME=Hi-Life&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-5&AV_TITLE=Hi-Life&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Humanities&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=Hi-Life&AV_USERAGENT=MX_USER_AGENT&AV_CUSTOM17=Google--520678__174__12810__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-12810
 
-#EXTINF:-1 tvg-logo="",Kung Fu Movies
-https://s2host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config2/d/XUU229YVT9R4U3TK0SQC/hls3/now_-1m_15s/m.m3u8?ads.vast_id=SGL104&ads.channel_name=Kung%20Fu%20Movies&ads.content_genre=Action%2CClassic%2CMovies&ads.content_series=invincible%20obsessed%20fighter.1982.exported&ads.ic=IAB1-5&ads.provider=Global%20Media&ads.rating=TV14&device_devicetype=desktop_web&height=1080&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920&app_version=0.0.0&ccpa_us_privacy=1YNY&ads.cdnhost=s2host3.localnow.api.cms.amdvids.com&ads.playbackid=7DB404D9-5CF0-414C-9A60-A05839756563&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=7DB404D9-5CF0-414C-9A60-A05839756563&ads.n4=content_name&ads.v4=EPG%20%7C%20Kung%20Fu%20Movies&ads.n21=content_livestream&ads.v21=1&ads.n22=app_version&ads.v22=0.0.0&ads.n23=device_type&ads.v23=&ads.n24=app_bundle&ads.v24=&ads.n25=pos&ads.v25=midroll&ads.n26=cust_devicename&ads.v26=desktop_web&ads.n27=ua&ads.v27=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n28=channel_id&ads.v28=7DB404D9-5CF0-414C-9A60-A05839756563&ads.n29=channel_name&ads.v29=EPG%20%20Kung%20Fu%20Movies&ads.n30=ifa_type&ads.v30=&ads.n31=w&ads.v31=1920&ads.n32=did&ads.v32=&ads.n33=url&ads.v33=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n34=content_producer_name&ads.v34=SotalCloud%20INC&ads.n35=content_custom_1_param&ads.v35=7DB404D9-5CF0-414C-9A60-A05839756563&ads.n36=channel_company_id&ads.v36=AMDP500264&ads.n37=app_store_url&ads.v37=&ads.n38=channel_corp&ads.v38=SotalCloud%20INC&ads.n39=us_privacy&ads.v39=1NYY&ads.n40=gpp&ads.v40=&ads.n41=content_provider&ads.v41=kung-fu-movies&ads.n42=app_name&ads.v42=&ads.n43=channel_rating&ads.v43=TV-PG&ads.n44=channel_title&ads.v44=EPG%20%20Kung%20Fu%20Movies&ads.n45=h&ads.v45=1080&ads.n46=ip&ads.v46=187.14.239.54&ads.n47=gpp_sid&ads.v47=&ads.n48=content_custom_2_param&ads.v48=AMDB012682&ads.n49=device_model&ads.v49=&ads.n50=network_name&ads.v50=kung-fu-movies&ads.n51=device_make&ads.v51=&ads.n52=channel_brand_id&ads.v52=AMDB012682&ads.n53=dnt&ads.v53=&ads.n54=channel_ext_id&ads.v54=61f9beda75ae24607c1e2885&ads.n55=channel_language&ads.v55=en&ads.n56=content_type&ads.v56=channel&ads.n57=channel_genre&ads.v57=Action%2FAdventure&ads.n58=content_custom_3_param&ads.v58=channel
 
 #EXTINF:-1 channel-id="ed1ad60fa9a05f34bf5d4e8b09460d6b" tvg-id="ed1ad60fa9a05f34bf5d4e8b09460d6b" tvg-chno="393" tvg-name="About K-Content by CJ ENM" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ed1ad60fa9a05f34bf5d4e8b09460d6b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1665780149983_INFO_HUD_72dpi_copy.png",K-Content
 https://jmp2.uk/rok-ed1ad60fa9a05f34bf5d4e8b09460d6b.m3u8
@@ -370,12 +369,18 @@ https://455bc5fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VmlkYW
 https://2a39c98a1bdd45ef8a27ddeed9415ae1.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_WatchMojo/playlist.m3u8?ads.wurl_channel=1109&ads.wurl_name=WatchMojo&ads.coppa=0&ads.device_id=4600ee29-373a-48e1-a2df-0d83afe67e5d&ads.dnt=0&ads.lmt=&ads.us_privacy=1YNN&ads.gdpr=0&ads.consent=&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.url=&ads.device_make=&ads.device_model=&ads.tv_language=&ads.tv_vendor=&ads.brand_name=&ads.tv_model=&ads.language=&ads.gender=F%2CM&ads.age=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&ads.duration=&ads.content_producer_name=WURL_WatchMojo_WatchMojo&ads.content_custom_1_param=WURL&ads.rlaxx_session_id=&ads.height=&ads.width=&ads.rlaxx_iab_category=IAB1&ads.rlaxx_content_category=IAB1%2CIAB1-5%2CIAB1-6%2CIAB1-7&ads.rlaxx_genre=Lifestyle&ads.rlaxx_rating=12%2B&ads.livestream=1&ads.max_ad_duration=30&ads.min_ad_duration=5&ads.tag_id=106435&ads.channel_number=0105&ads.placement=1&ads.autoplay=1&ads.mute=0&ads.skip=0
 
 #EXTINF:-1 tvg-id="673499" tvg-logo="https://canvas-lb.tubitv.com/opts/82sRW6C5W2iQ3w==/a5324ff4-3c3b-472f-b6e3-10d6e6e479c6/CHgQeDoFMS4xLjlAAQ==",CINEVAULT
+https://wurlgameshownetwork.global.transmit.live/hls/68d16f229e868efab9c34b16/v1/gsn_cinevault_80s_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=691&wurl_name=Cinevault&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
+
 #EXTINF:-1 tvg-id="673500" tvg-logo="https://canvas-lb.tubitv.com/opts/yeukiWgw3Zn-lQ==/07448ddf-973b-4340-8779-32376a973248/CHgQeDoFMS4xLjlAAQ==",CINEVAULT: Classics
+https://wurlgameshownetwork.global.transmit.live/hls/68d16fc891b992ec0d46bfe0/v1/gsn_cinevault_classics_2/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1043&wurl_name=CinevaultClassics&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
 
 #EXTINF:-1 tvg-id="",Cinevault Classics 2
 https://gsn-cinevault-classics-1-us.roku.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="673498" tvg-logo="https://canvas-lb.tubitv.com/opts/1Kab-_4lb3EISw==/bda0dfca-9c16-4b67-8930-324a4b7a0dbd/CHgQeDoFMS4xLjlAAQ==",CINEVAULT: Westerns
+#EXTINF:-1 tvg-id="" tvg-logo="https://canvas-lb.tubitv.com/opts/1Kab-_4lb3EISw==/bda0dfca-9c16-4b67-8930-324a4b7a0dbd/CHgQeDoFMS4xLjlAAQ==",CINEVAULT: Westerns
+https://wurlgameshownetwork.global.transmit.live/hls/68d173430531b397b61a7794/v1/gsn_cinevault_westerns_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=690&wurl_name=CinevaultWesterns&coppa=0&uid=[DEVICE_ID]&rdid=[IFA]&ifatype=[IFA_TYPE]&dnt=[LMT]&donotsell=[DNS]&isgdpr=[GDPR]&gdpr=[GDPR_CONSENT]&country=[COUNTRY]&pr=[US_PRIVACY]&appstoreurl=[APP_STOREURL]&bundleid=[APP_BUNDLE]&appname=[APP_NAME]&appversion=[APP_VERSION]&dt=[DEVICE_TYPE]&make=[DEVICE_MAKE]&model=[DEVICE_MODEL]&targetad=[TARGETAD_ALLOWED]&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
+
+
 
 #EXTINF:-1 tvg-id="grit.us" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/grittv.png",Grit TV
 http://fortv.cc:8080/live/cliff.kutney@rogers.com/Qr42PWjQPb/20861.ts
@@ -405,6 +410,12 @@ https://4a1a17273dc04aa2bb362302205c0239.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-id="",Free Western
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814536/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814536&ads.xumo_streamId=88814536&declaredCC1Language=en&ads.caid=XumoFreeWesterns&ads.csid=tcl2_us_xumofreewesterns_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Western&ads._fw_content_category=IAB1-5&ads._fw_content_genre=movies&ads._fw_content_language=en&ads._fw_content_rating=mpaa-r&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=5&ads.xumo_contentName=XumoFreeWesterns&ads.xumo_providerId=5&ads.xumo_providerName=XumoFreeWesterns&ads.xumo_channelName=XumoFreeWesterns&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
 
+
+#EXTINF:-1 tvg-id="",80s Rewind
+https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
+
+#EXTINF:-1 tvg-id="",90s Throwback
+https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
 
 
 #EXTINF:-1 tvg-id="",Action hollywood movie
