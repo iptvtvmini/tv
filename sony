@@ -154,8 +154,14 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-sportsgrid-vizio/playlist.m3
 #EXTINF:-1 channel-id="51dea927355343df5a6f26545d07adc8" tvg-id="51dea927355343df5a6f26545d07adc8" tvg-chno="204" tvg-name="Swerve Women’s Sports" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/51dea927355343df5a6f26545d07adc8/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1764599519489_Swerve_Womens_Sports_260x147_Info_HUD_Channel_Identifier.png",Swerve Sports
 https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8
 
+#EXTINF:-1 tvg-logo="",Cowboy+ Sports
+https://s11host2.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config13/playlist.m3u8?ads.cdnhost=s11host2.localnow.api.cms.amdvids.com&ads.playbackid=4C6109C1-6E34-4433-96E0-C5CC5C1061E0&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=4C6109C1-6E34-4433-96E0-C5CC5C1061E0&ads.n4=content_name&ads.v4=Cowboy+%20Sports&ads.n21=device_type&ads.v21=&ads.n22=h&ads.v22=1080&ads.n23=app_version&ads.v23=0.0.0&ads.n24=content_type&ads.v24=channel&ads.n25=app_bundle&ads.v25=&ads.n26=gpp_sid&ads.v26=&ads.n27=app_store_url&ads.v27=&ads.n28=content_custom_2_param&ads.v28=AMDB013681&ads.n29=ifa_type&ads.v29=&ads.n30=gpp&ads.v30=&ads.n31=channel_corp&ads.v31=Teton%20Ridge%20LLC&ads.n32=ip&ads.v32=187.14.239.54&ads.n33=device_make&ads.v33=&ads.n34=channel_genre&ads.v34=Sports&ads.n35=channel_id&ads.v35=4C6109C1-6E34-4433-96E0-C5CC5C1061E0&ads.n36=channel_ext_id&ads.v36=&ads.n37=content_provider&ads.v37=the-cowboy-channel&ads.n38=channel_company_id&ads.v38=AMDP500567&ads.n39=content_livestream&ads.v39=1&ads.n40=channel_language&ads.v40=en&ads.n41=ua&ads.v41=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n42=app_name&ads.v42=&ads.n43=device_model&ads.v43=&ads.n44=content_custom_3_param&ads.v44=channel&ads.n45=channel_title&ads.v45=Cowboy+%20Sports&ads.n46=url&ads.v46=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n47=channel_name&ads.v47=Cowboy+%20Sports&ads.n48=channel_rating&ads.v48=TV-PG&ads.n49=cust_devicename&ads.v49=desktop_web&ads.n50=dnt&ads.v50=&ads.n51=w&ads.v51=1920&ads.n52=content_producer_name&ads.v52=Teton%20Ridge%20LLC&ads.n53=pos&ads.v53=midroll&ads.n54=us_privacy&ads.v54=1NYY&ads.n55=content_custom_1_param&ads.v55=4C6109C1-6E34-4433-96E0-C5CC5C1061E0&ads.n56=did&ads.v56=&ads.n57=network_name&ads.v57=the-cowboy-channel&ads.n58=channel_brand_id&ads.v58=AMDB013681
 
+#EXTINF:-1 tvg-logo="",Bowling TV
+https://wurltripleb.global.transmit.live/hls/6a5fb045d8950f7f33594d53/v1/eleven_bowlingtv_1/vizio_us/latest/main/hls/bowl.m3u8?wurl_channel=2195&wurl_name=BowlingTV&coppa=0&rdid=%7bADID%7d&dnt=%7bTARGETOPT%7d&pr=%7bUSPRIVACY%7d&ifatype=%7bIFATYPE%7d&lmt=%7bLMT%7d&bundleid=%7bAPP_BUNDLE%7d&appname=%7bAPP_NAME%7d&appstoreurl=%7bAPP_STORE_URL%7d&domain=%7bDOMAIN%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&make=%7bDEVICE_MAKE%7d&vizio_network_name=%7bVIZIO_NETWORK_NAME%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NTAxOTY1ODMzN30
 
+#EXTINF:-1 tvg-logo="",Women's Sports Network
+https://womensnetwork-vizio.amagi.tv/hls/amagi_hls_data_vizioAAAA-womensnetwork-vizio/CDN/playlist.m3u8?device[did]=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk5NDcwMTYwMH0
 
 
 
@@ -222,6 +228,8 @@ http://fortv.cc:8080/live/cliff.kutney@rogers.com/Qr42PWjQPb/57253.ts
 
 
 
+#EXTINF:-1 tvg-logo="",The First 48 by A&E
+https://9cf535ad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRmlyc3Q0OF9ITFM/playlist.m3u8?ads.wurl_channel=1853&ads.wurl_name=First48&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizio_network_name=%7bVIZIO_NETWORK_NAME%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDU3ODY1ODYwMn0
 
 #EXTINF:-1 tvg-id="aande.us" tvg-logo="https://docdog.top/Logotv/countries//A&E.jpg",A&E
 http://fortv.cc:8080/live/cliff.kutney@rogers.com/Qr42PWjQPb/59056.ts
@@ -239,11 +247,11 @@ http://fortv.cc:8080/live/cliff.kutney@rogers.com/Qr42PWjQPb/20194.ts
 #EXTINF:-1 tvg-id="" tvg-logo="https://docdog.top/Logotv/countries/united-states/game-show-network-us.png",Game Show Network
 https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="gameshownetwork.ca" tvg-logo="https://docdog.top/Logotv/countries/united-states/game-show-network-us.png",Game Show Network
+#EXTINF:-1 tvg-id="gameshownetwork.ca" tvg-logo="https://docdog.top/Logotv/countries/united-states/game-show-network-us.png",Game Show Network 2
 http://fortv.cc:8080/live/cliff.kutney@rogers.com/Qr42PWjQPb/57430.ts
 
 #EXTINF:-1 tvg-id="673411" tvg-logo="https://canvas-lb.tubitv.com/opts/ZiXULUiKSeFNHQ==/6f7f3b3f-a050-4254-82eb-2c705dab77a6/CHgQeDoFMS4xLjlAAQ==",Game Show Central
-https://live-manifest.production-public.tubi.io/live/94afd871-77af-49a7-b040-10b1a9cbcddd/playlist.m3u8
+https://d56be438.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR2FtZVNob3dDZW50cmFsX0hMUw/playlist.m3u8?ads.wurl_channel=416&ads.wurl_name=GameShowCentral&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6MjkyNzUyNTMyM30
 
 #EXTINF:-1 tvg-id=="23427355f7f35851b75a210d7cca22a4" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/23427355f7f35851b75a210d7cca22a4/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1683068649411_CNG_Roku_HUD_Center.png",Celebrity Name Game
 https://jmp2.uk/rok-23427355f7f35851b75a210d7cca22a4.m3u8
@@ -252,14 +260,32 @@ https://jmp2.uk/rok-23427355f7f35851b75a210d7cca22a4.m3u8
 #EXTINF:-1 tvg-id="",Deal or no deal
 https://dbrb49pjoymg4.cloudfront.net/10001/99991113/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991113&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=EndemolshineDealNoDeal&ads.csid=xumo_[PLATFORM]_EndemolshineDealNoDeal_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=2041&ads.xumo_contentName=EndemolshineDealNoDeal&ads.xumo_providerId=2041&ads.xumo_providerName=EndemolshineDealNoDeal&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991113&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
 
+#EXTINF:-1 tvg-logo="",Deal or No Deal 2
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-dealornodeal-vizious/playlist.m3u8?did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6NDAwNjE4MDI0Mn0
+
 #EXTINF:-1 tvg-id="",Family Feud
 https://dbrb49pjoymg4.cloudfront.net/10001/99991232/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991232&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=FamilyFeud&ads.csid=xumo_[PLATFORM]_FamilyFeud_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=170&ads.xumo_contentName=FamilyFeud&ads.xumo_providerId=170&ads.xumo_providerName=FamilyFeud&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991232&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
+
+#EXTINF:-1 tvg-logo="",Family Feud 2
+https://dp86zvvitxks3.cloudfront.net/10901/88885592/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88885592&ads.xumo_streamId=88885592&ads.channelId=88885592&ads.supply_id=30010&withResolution=true&ads.csid=viziowatchfree_us_familyfeud_ssai&ads.caid=FamilyFeud&ads._fw_coppa=0&ads._fw_content_category=IAB1-7&ads._fw_content_genre=Entertainment%2cGameShow%2cGV%2cQG&ads._fw_content_language=en&ads._fw_content_rating=tv-pg&ads._fw_h_x_country=US&ads.xumo_contentId=170&ads.xumo_contentName=FamilyFeud&ads.xumo_providerId=170&ads.xumo_providerName=FamilyFeud&ads.xumo_channelName=FamilyFeud&ads._fw_content_programmer_brand=FamilyFeud&ads.xumo_adsystem=mediatailor&ads.tpcl=MIDROLL&ads.channelName=FamilyFeud&ads.xumo_imdb_genre=&ads.amznslotId=&ads.xumo_platform=viziowatchfree&ads._fw_player_width=%7bWIDTH%7d&ads._fw_player_height=%7bHEIGHT%7d&ads._fw_is_lat=%7bLMT%7d&ads._fw_us_privacy=%7bUSPRIVACY%7d&ads._fw_app_bundle=%7bAPP_BUNDLE%7d&ads._fw_deviceMake=%7bDEVICE_MAKE%7d&ads._fw_device_model=%7bDEVICE_MODEL%7d&ads._fw_devicetype=%7bDEVICE_TYPE%7d&ads.domain=%7bDOMAIN%7d&ads.gpp=%7bGPP%7d&ads.gpp_sid=%7bGPP_SID%7d&ads.appName=%7bAPP_NAME%7d&ads.xumo_ifa=%7bADID%7d&ads.xumo_ifaType=%7bIFATYPE%7d&ads._fw_app_store_url=%7bAPP_STORE_URL%7d&ads.appVersion=%7bAPP_VERSION%7d&ads.vizdartoken=eyJhdWQiOiI5NiIsIndmcGNpZCI6NDYzOTQ5MDUwOX0
+
+#EXTINF:-1 tvg-logo="",America Says
+https://cc3ef708b52a416a9fc46bf9ac7ab7dc.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1647-AMERICASAYS-VIZIO/playlist.m3u8?ads.did=%7bADID%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.lmt=%7bLMT%7d&ads.ifa_type=%7bIFATYPE%7d&vizdartoken=eyJhdWQiOiIxNDkiLCJ3ZnBjaWQiOjUwOTE3Mzg1Mzl9
 
 #EXTINF:-1 tvg-id="",25 Word
 https://dbrb49pjoymg4.cloudfront.net/10001/99991659/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991659&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=GameShowAGoGo&ads.csid=xumo_[PLATFORM]_GameShowAGoGo_ssai&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads._fw_coppa=0&ads.genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_rating=[content_rating]&ads.xumo_contentId=2775&ads.xumo_contentName=GameShowAGoGo&ads.xumo_providerId=2775&ads.xumo_providerName=GameShowAGoGo&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.channelId=99991659&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appName=xumo&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9EWffqx.png",Impossible Quiz Show
 https://bbc-impossible-1-us.roku.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="",Let's Make a Deal
+https://jmp2.uk/rok-ffe5d9e0480d1c5e1dcead3abd966ac7.m3u8
+
+#EXTINF:-1 tvg-logo="",Supermarket Sweep
+https://jmp2.uk/rok-62b4eba68f3051c68d2beb22dc94ebbc.m3u8
+
+
+
 
 #EXTINF:-1 channel-id="3580b15015379c4256440b0e119d46ed" tvg-id="3580b15015379c4256440b0e119d46ed" tvg-chno="629" tvg-name="America's Got Talent" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3580b15015379c4256440b0e119d46ed/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1775265472400_AGT_HUD_260x147_CenterAligned.png",America's Got Talent
 https://jmp2.uk/rok-3580b15015379c4256440b0e119d46ed.m3u8
@@ -331,6 +357,9 @@ https://livechannel.mdc.akamaized.net/stitch/livechannel/1279/master.m3u8?channe
 #EXTINF:-1 tvg-id="" tvg-logo="",Hi Life
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=670a0fe52522596e22014d24&AV_CHANNEL_NAME=Hi-Life&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-G&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-5&AV_TITLE=Hi-Life&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Humanities&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=Hi-Life&AV_USERAGENT=MX_USER_AGENT&AV_CUSTOM17=Google--520678__174__12810__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-12810
 
+#EXTINF:-1 tvg-logo="",Kung Fu Movies
+https://s2host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config2/d/XUU229YVT9R4U3TK0SQC/hls3/now_-1m_15s/m.m3u8?ads.vast_id=SGL104&ads.channel_name=Kung%20Fu%20Movies&ads.content_genre=Action%2CClassic%2CMovies&ads.content_series=invincible%20obsessed%20fighter.1982.exported&ads.ic=IAB1-5&ads.provider=Global%20Media&ads.rating=TV14&device_devicetype=desktop_web&height=1080&ip_addr=187.14.239.54&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920&app_version=0.0.0&ccpa_us_privacy=1YNY&ads.cdnhost=s2host3.localnow.api.cms.amdvids.com&ads.playbackid=7DB404D9-5CF0-414C-9A60-A05839756563&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=7DB404D9-5CF0-414C-9A60-A05839756563&ads.n4=content_name&ads.v4=EPG%20%7C%20Kung%20Fu%20Movies&ads.n21=content_livestream&ads.v21=1&ads.n22=app_version&ads.v22=0.0.0&ads.n23=device_type&ads.v23=&ads.n24=app_bundle&ads.v24=&ads.n25=pos&ads.v25=midroll&ads.n26=cust_devicename&ads.v26=desktop_web&ads.n27=ua&ads.v27=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n28=channel_id&ads.v28=7DB404D9-5CF0-414C-9A60-A05839756563&ads.n29=channel_name&ads.v29=EPG%20%20Kung%20Fu%20Movies&ads.n30=ifa_type&ads.v30=&ads.n31=w&ads.v31=1920&ads.n32=did&ads.v32=&ads.n33=url&ads.v33=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n34=content_producer_name&ads.v34=SotalCloud%20INC&ads.n35=content_custom_1_param&ads.v35=7DB404D9-5CF0-414C-9A60-A05839756563&ads.n36=channel_company_id&ads.v36=AMDP500264&ads.n37=app_store_url&ads.v37=&ads.n38=channel_corp&ads.v38=SotalCloud%20INC&ads.n39=us_privacy&ads.v39=1NYY&ads.n40=gpp&ads.v40=&ads.n41=content_provider&ads.v41=kung-fu-movies&ads.n42=app_name&ads.v42=&ads.n43=channel_rating&ads.v43=TV-PG&ads.n44=channel_title&ads.v44=EPG%20%20Kung%20Fu%20Movies&ads.n45=h&ads.v45=1080&ads.n46=ip&ads.v46=187.14.239.54&ads.n47=gpp_sid&ads.v47=&ads.n48=content_custom_2_param&ads.v48=AMDB012682&ads.n49=device_model&ads.v49=&ads.n50=network_name&ads.v50=kung-fu-movies&ads.n51=device_make&ads.v51=&ads.n52=channel_brand_id&ads.v52=AMDB012682&ads.n53=dnt&ads.v53=&ads.n54=channel_ext_id&ads.v54=61f9beda75ae24607c1e2885&ads.n55=channel_language&ads.v55=en&ads.n56=content_type&ads.v56=channel&ads.n57=channel_genre&ads.v57=Action%2FAdventure&ads.n58=content_custom_3_param&ads.v58=channel
+
 #EXTINF:-1 channel-id="ed1ad60fa9a05f34bf5d4e8b09460d6b" tvg-id="ed1ad60fa9a05f34bf5d4e8b09460d6b" tvg-chno="393" tvg-name="About K-Content by CJ ENM" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ed1ad60fa9a05f34bf5d4e8b09460d6b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1665780149983_INFO_HUD_72dpi_copy.png",K-Content
 https://jmp2.uk/rok-ed1ad60fa9a05f34bf5d4e8b09460d6b.m3u8
 
@@ -341,23 +370,19 @@ https://455bc5fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VmlkYW
 https://2a39c98a1bdd45ef8a27ddeed9415ae1.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_WatchMojo/playlist.m3u8?ads.wurl_channel=1109&ads.wurl_name=WatchMojo&ads.coppa=0&ads.device_id=4600ee29-373a-48e1-a2df-0d83afe67e5d&ads.dnt=0&ads.lmt=&ads.us_privacy=1YNN&ads.gdpr=0&ads.consent=&ads.app_name=Whale+TV%2B&ads.app_store=Browser&ads.url=&ads.device_make=&ads.device_model=&ads.tv_language=&ads.tv_vendor=&ads.brand_name=&ads.tv_model=&ads.language=&ads.gender=F%2CM&ads.age=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&ads.duration=&ads.content_producer_name=WURL_WatchMojo_WatchMojo&ads.content_custom_1_param=WURL&ads.rlaxx_session_id=&ads.height=&ads.width=&ads.rlaxx_iab_category=IAB1&ads.rlaxx_content_category=IAB1%2CIAB1-5%2CIAB1-6%2CIAB1-7&ads.rlaxx_genre=Lifestyle&ads.rlaxx_rating=12%2B&ads.livestream=1&ads.max_ad_duration=30&ads.min_ad_duration=5&ads.tag_id=106435&ads.channel_number=0105&ads.placement=1&ads.autoplay=1&ads.mute=0&ads.skip=0
 
 #EXTINF:-1 tvg-id="673499" tvg-logo="https://canvas-lb.tubitv.com/opts/82sRW6C5W2iQ3w==/a5324ff4-3c3b-472f-b6e3-10d6e6e479c6/CHgQeDoFMS4xLjlAAQ==",CINEVAULT
-https://live-manifest.production-public.tubi.io/live/15fe77d7-34df-4384-8180-8c30103139a4/playlist.m3u8
-
 #EXTINF:-1 tvg-id="673500" tvg-logo="https://canvas-lb.tubitv.com/opts/yeukiWgw3Zn-lQ==/07448ddf-973b-4340-8779-32376a973248/CHgQeDoFMS4xLjlAAQ==",CINEVAULT: Classics
-https://live-manifest.production-public.tubi.io/live/bc5e92ba-e53c-460e-ad8d-28e31445abf9/playlist.m3u8
 
 #EXTINF:-1 tvg-id="",Cinevault Classics 2
 https://gsn-cinevault-classics-1-us.roku.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="673498" tvg-logo="https://canvas-lb.tubitv.com/opts/1Kab-_4lb3EISw==/bda0dfca-9c16-4b67-8930-324a4b7a0dbd/CHgQeDoFMS4xLjlAAQ==",CINEVAULT: Westerns
-https://live-manifest.production-public.tubi.io/live/d2895ecc-d556-481f-bc6f-db71b5366b40/playlist.m3u8
-
 
 #EXTINF:-1 tvg-id="grit.us" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/grittv.png",Grit TV
 http://fortv.cc:8080/live/cliff.kutney@rogers.com/Qr42PWjQPb/20861.ts
 
 #EXTINF:-1 tvg-id="684170" tvg-logo="https://canvas-lb.tubitv.com/opts/aBwIuhHsOE8fLQ==/9ba330f3-9b7c-436d-9eb3-ca24daeaa59a/CHgQeDoFMS4xLjlAAQ==",Grit Xtra
-https://live-manifest.production-public.tubi.io/live/e83c161c-4949-499b-b2b6-195337c7fd18/playlist.m3u8
+https://286eba24.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fR3JpdFh0cmFfSExT/playlist.m3u8?ads.wurl_channel=1208&ads.wurl_name=GritXtra&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizio_network_name=%7bVIZIO_NETWORK_NAME%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6Mzc4ODM2ODI3MH0
+
 
 #EXTINF:-1 channel-id="c5a72a598a355db4b1781ca075280773" tvg-id="c5a72a598a355db4b1781ca075280773" tvg-chno="319" tvg-name="FilmRise Western" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c5a72a598a355db4b1781ca075280773/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1673453694643_FilmRiseWestern_HUDlogo_260x147_copy.png",FilmRise Western
 https://jmp2.uk/rok-c5a72a598a355db4b1781ca075280773.m3u8
@@ -442,6 +467,12 @@ https://d3f4oii5n0oeqi.cloudfront.net/11701/88814534/hls/master.m3u8?includeAsse
 
 #EXTINF:-1 tvg-id="",Free Action Movies
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814531/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814531&ads.xumo_streamId=88814531&declaredCC1Language=en&ads.caid=XumoFreeActionMovies&ads.csid=tcl2_us_xumofreeactionmovies_ssai&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads.appName=%5BAPP_NAME%5D&ads.appVersion=%5BAPP_VERSION%5D&ads._fw_app_bundle=%5BTCL_APP_BUNDLE%5D&ads.genre=Action&ads._fw_content_category=IAB1-5&ads._fw_content_genre=movies&ads._fw_content_language=en&ads._fw_content_rating=mpaa-r&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_coppa=0&ads._fw_is_lat=%5BLMT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_h_x_country=US&ads._fw_player_width=%5BPLAYER_WIDTH%5D&ads._fw_player_height=%5BPLAYER_HEIGHT%5D&ads.xumo_contentId=5&ads.xumo_contentName=XumoFreeActionMovies&ads.xumo_providerId=5&ads.xumo_providerName=XumoFreeActionMovies&ads.xumo_channelName=XumoFreeActionMovies&ads._fw_app_store_url=%5BTCL_APP_STORE_URL%5D
+
+#EXTINF:-1 tvg-logo="",Horror Machine
+https://s4host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config5/dist/localnow/82/hls/master/playlist.m3u8?ads.cdnhost=s4host4.localnow.api.cms.amdvids.com&ads.playbackid=79549FA0-4EBE-48C3-957F-037BA02E827F&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=79549FA0-4EBE-48C3-957F-037BA02E827F&ads.n4=content_name&ads.v4=EPG%20%7C%20Horror%20Machine&ads.n21=ip&ads.v21=187.14.239.54&ads.n22=channel_rating&ads.v22=TV-PG&ads.n23=channel_title&ads.v23=EPG%20%20Horror%20Machine&ads.n24=content_provider&ads.v24=horror-machine&ads.n25=gpp&ads.v25=&ads.n26=channel_company_id&ads.v26=AMDP500508&ads.n27=content_livestream&ads.v27=1&ads.n28=content_type&ads.v28=channel&ads.n29=channel_corp&ads.v29=Navio%20Networks%20INC&ads.n30=dnt&ads.v30=&ads.n31=w&ads.v31=1920&ads.n32=us_privacy&ads.v32=1NYY&ads.n33=device_make&ads.v33=&ads.n34=channel_name&ads.v34=EPG%20%20Horror%20Machine&ads.n35=did&ads.v35=&ads.n36=ua&ads.v36=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n37=channel_id&ads.v37=79549FA0-4EBE-48C3-957F-037BA02E827F&ads.n38=channel_ext_id&ads.v38=6058394aaceae9658754f502&ads.n39=app_bundle&ads.v39=&ads.n40=content_custom_3_param&ads.v40=channel&ads.n41=pos&ads.v41=midroll&ads.n42=content_custom_1_param&ads.v42=79549FA0-4EBE-48C3-957F-037BA02E827F&ads.n43=channel_brand_id&ads.v43=AMDB012040&ads.n44=device_model&ads.v44=&ads.n45=content_producer_name&ads.v45=Navio%20Networks%20INC&ads.n46=cust_devicename&ads.v46=desktop_web&ads.n47=h&ads.v47=1080&ads.n48=url&ads.v48=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n49=app_name&ads.v49=&ads.n50=device_type&ads.v50=&ads.n51=channel_genre&ads.v51=Horror&ads.n52=app_store_url&ads.v52=&ads.n53=content_custom_2_param&ads.v53=AMDB012040&ads.n54=app_version&ads.v54=0.0.0&ads.n55=network_name&ads.v55=horror-machine&ads.n56=channel_language&ads.v56=en&ads.n57=gpp_sid&ads.v57=&ads.n58=ifa_type&ads.v58=
+
+#EXTINF:-1 tvg-logo="",Horror Plus
+https://s11host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playout/amg02042/amg02042c43/amgplt0096/amgplt0096.m3u8?ads.cdnhost=s11host5.localnow.api.cms.amdvids.com&ads.playbackid=746F014B-ACE1-4DE4-B494-BFAE6DE92608&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=746F014B-ACE1-4DE4-B494-BFAE6DE92608&ads.n4=content_name&ads.v4=Horror%20Plus&ads.n21=content_producer_name&ads.v21=OTT%20Studio%20LLC&ads.n22=us_privacy&ads.v22=1NYY&ads.n23=channel_title&ads.v23=Horror%20Plus&ads.n24=content_custom_2_param&ads.v24=AMDB013844&ads.n25=ifa_type&ads.v25=&ads.n26=gpp_sid&ads.v26=&ads.n27=content_livestream&ads.v27=1&ads.n28=device_model&ads.v28=&ads.n29=dnt&ads.v29=&ads.n30=content_custom_1_param&ads.v30=746F014B-ACE1-4DE4-B494-BFAE6DE92608&ads.n31=device_make&ads.v31=&ads.n32=channel_company_id&ads.v32=AMDP500517&ads.n33=channel_ext_id&ads.v33=&ads.n34=channel_name&ads.v34=Horror%20Plus&ads.n35=channel_corp&ads.v35=OTT%20Studio%20LLC&ads.n36=cust_devicename&ads.v36=desktop_web&ads.n37=channel_id&ads.v37=746F014B-ACE1-4DE4-B494-BFAE6DE92608&ads.n38=url&ads.v38=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n39=channel_brand_id&ads.v39=AMDB013844&ads.n40=channel_rating&ads.v40=TV-PG&ads.n41=content_type&ads.v41=channel&ads.n42=ua&ads.v42=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n43=app_name&ads.v43=&ads.n44=h&ads.v44=1080&ads.n45=channel_genre&ads.v45=Horror&ads.n46=channel_language&ads.v46=en&ads.n47=app_version&ads.v47=0.0.0&ads.n48=network_name&ads.v48=horror-plus&ads.n49=w&ads.v49=1920&ads.n50=app_store_url&ads.v50=&ads.n51=pos&ads.v51=midroll&ads.n52=content_custom_3_param&ads.v52=channel&ads.n53=ip&ads.v53=187.14.239.54&ads.n54=gpp&ads.v54=&ads.n55=app_bundle&ads.v55=&ads.n56=did&ads.v56=&ads.n57=device_type&ads.v57=&ads.n58=content_provider&ads.v58=horror-plus
 
 #EXTINF:-1 tvg-id="",Best Action TV
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67594f7d55f6bc5a0e08f0e9&AV_CHANNEL_NAME=BEST-ACTION-TV&AV_CONTENT_LANGUAGE=en&AV_CONTENT_RATING=TV-PG&cb=MX_CACHEBUSTER&AV_APPPKGNAME=MX_APP_BUNDLE&AV_APPNAME=MX_APP_NAME&AV_APPSTOREURL=MX_APP_STORE_URL&AV_WIDTH=MX_WIDTH&AV_HEIGHT=MX_HEIGHT&AV_LANGUAGE=MX_DEVICE_LANGUAGE&AV_IFA_TYPE=MX_IFA_TYPE&AV_CATEGORY=IAB1-5&AV_TITLE=BEST-ACTION-TV&AV_EPISODE=MX_CONTENT_EPISODE&AV_CONTENT_GENRE=Action&AV_GDPR=MX_GDPR&AV_CONSENT=MX_CONSENT&AV_COPPA=MX_COPPA&AV_IDFA=MX_IFA&AV_CCPA=MX_US_PRIVACY&AV_CONTENT_CHANNEL=BEST-ACTION-TV&AV_CUSTOM17=Google--520678__86__6119__0__0__0____MP&AV_CUSTOM18=MX_GIVN&AV_CUSTOM19=pn%3D2v2lTwj4%26context%3Dmid-6119
@@ -580,6 +611,16 @@ https://ffb62e3d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVF
 
 #EXTINF:-1 tvg-id="" tvg-logo="",Unxplained Zone
 https://b6a8df82.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VmlkYWEtdXNfVW5YcGxhaW5lZFpvbmVfSExT/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="",How To
+https://amg00136-wbd-amg00136c16-firetv-us-10124.playouts.now.amagi.tv/playlist.m3u8
+
+
+
+
+
+
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UNZ8bef.png",NHL Network
 https://nhl-firetv.amagi.tv/playlist.m3u8
